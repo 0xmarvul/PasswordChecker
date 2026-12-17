@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:005a3c,100:0d1117&height=200&section=header&text=The%20Password%20Gauntlet&fontSize=42&fontColor=00CFA8&animation=twinkling&fontAlignY=40&desc=24%20Rules.%20No%20Mercy.%20Good%20Luck.&descAlignY=64&descSize=16&descColor=8B949E" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120,45:0d5a6e,100:0b1120&height=200&section=header&text=The%20Password%20Gauntlet&fontSize=42&fontColor=00D9FF&animation=twinkling&fontAlignY=40&desc=24%20Rules.%20No%20Mercy.%20Good%20Luck.&descAlignY=64&descSize=16&descColor=8B949E" width="100%"/>
 
 </div>
 
 <div align="center">
 
-[![Live](https://img.shields.io/badge/Live-0xmarvul.github.io-00CFA8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://0xmarvul.github.io/PasswordChecker/)
+[![Live](https://img.shields.io/badge/Live-0xmarvul.github.io-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://0xmarvul.github.io/PasswordChecker/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Marwan%20Khodair-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marwan-khodair)
 [![Gmail](https://img.shields.io/badge/Gmail-marwankhodair0%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marwankhodair0@gmail.com)
 
@@ -63,4 +63,4 @@ Not your average password checker. 24 rules stand between you and digital safety
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:005a3c,100:0d1117&height=120&section=footer&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120,45:0d5a6e,100:0b1120&height=120&section=footer&animation=twinkling" width="100%"/>
